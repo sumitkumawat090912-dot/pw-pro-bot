@@ -1,0 +1,20 @@
+{
+  "name": "VIP Study Bot v18",
+  "description": "VIP Study Bot - Telegram Bot with Study Mode, Extract Mode, TXT to Video",
+  "repository": "",
+  "keywords": ["telegram", "bot", "python"],
+  "buildpacks": [
+    {
+      "url": "heroku/python"
+    },
+    {
+      "url": "https://github.com/jonathanong/heroku-buildpack-ffmpeg-latest.git"
+    }
+  ],
+  "formation": {
+    "worker": {
+      "quantity": 1,
+      "size": "eco"
+    }
+  }
+}
